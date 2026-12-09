@@ -9,7 +9,7 @@
 | # | 内容 | 主なトピック | 結果 |
 |---|---|---|---|
 | [01](./01_mnist_2layer) | MNIST 手書き数字分類（2層ニューラルネット） | Affine / ReLU / Softmax-with-Loss レイヤ、誤差逆伝播法、勾配確認 | テスト精度 約97% |
-| 02 | 学習に関するテクニック（予定） | SGD / Momentum / AdaGrad / Adam、重みの初期値、Batch Normalization | – |
+| 02 | 学習に関するテクニック | SGD / Momentum / AdaGrad / Adam、重みの初期値、Batch Normalization | – |
 | 03 | 畳み込みニューラルネットワーク（予定） | Convolution / Pooling レイヤ | – |
 
 ## 動作環境
