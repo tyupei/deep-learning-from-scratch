@@ -10,7 +10,7 @@
 |---|---|---|---|
 | [01](./01_mnist_2layer) | MNIST 手書き数字分類（2層ニューラルネット） | Affine / ReLU / Softmax-with-Loss レイヤ、誤差逆伝播法、勾配確認 | テスト精度 約97% |
 | 02 | 学習に関するテクニック | SGD / Momentum / AdaGrad / Adam、重みの初期値、Batch Normalization | – |
-| 03 | 畳み込みニューラルネットワーク（予定） | Convolution / Pooling レイヤ | – |
+| [03](./03_cnn) | 畳み込みニューラルネットワーク（CNN） | Convolution / Pooling レイヤ、im2col、フィルタと特徴マップの可視化 | テスト精度 98.89%（2層ネットは約97%） |
 
 ## 動作環境
 
